@@ -1,0 +1,26 @@
+{
+  "voz": "edge:pt-PT-RaquelNeural",
+  "dias": {
+    "20261212": [
+      "primeira",
+      "salmo",
+      "evangelho"
+    ],
+    "20261213": [
+      "primeira",
+      "salmo",
+      "segunda",
+      "evangelho"
+    ],
+    "20261214": [
+      "primeira",
+      "salmo",
+      "evangelho"
+    ],
+    "20261215": [
+      "primeira",
+      "salmo",
+      "evangelho"
+    ]
+  }
+}
